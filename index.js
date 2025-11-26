@@ -47,7 +47,7 @@ app.post("/upload", upload.single('product'), (req, res) => {
     }
     res.json({
         success: 1,
-        imageurl: `http://localhost:${port}/images/${req.file.filename}`
+        imageurl: `https://e-commerce-backend-jwbc.onrender.com/images/${req.file.filename}`
     });
 });
 
